@@ -831,8 +831,8 @@ class LocalTools(
             tools.add(forgetSshHostKeyTool(context))
         }
         if (options.contains(LocalToolOption.Shizuku)) {
-            tools.add(me.rerere.rikkahub.data.ai.tools.local.shizukuExecTool(context)
-            tools.add(me.rerere.rikkahub.data.ai.tools.local.shizukuScreenshotTool(context))  // ← 新增这行
+            tools.add(me.rerere.rikkahub.data.ai.tools.local.shizukuExecTool(context))
+            tools.add(me.rerere.rikkahub.data.ai.tools.local.shizukuScreenshotTool(context))  
         }
         if (options.contains(LocalToolOption.TelegramBot)) {
             tools.add(telegramSetTokenTool(telegramBotPreferences, telegramBotClient))
